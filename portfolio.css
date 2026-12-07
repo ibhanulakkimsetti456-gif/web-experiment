@@ -1,0 +1,118 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+nav {
+    background-color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: blue;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+main {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+h1 {
+    color: blue;
+}
+
+h3 {
+    color:black;
+}
+
+p {
+    color: black;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    background-color: blue;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+footer {
+    text-align: center;
+    background-color: white;;
+    padding: 15px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+    }
+
+    main {
+        padding: 70px 20px;
+    }
+}
+
+main {
+    max-width: 900px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+main h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+main h2 {
+    color: blue;
+    margin-top: 30px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+main p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+ul {
+    margin: 20px 0;
+    padding-left: 40px;
+}
+
+li {
+    font-size: 17px;
+    color:black;
+    line-height: 2;
+}
+
+main h2 {
+    color: blue;
+    margin-top: 25px;
+}
+
+
